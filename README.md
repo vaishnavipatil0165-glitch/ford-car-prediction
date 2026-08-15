@@ -21,3 +21,38 @@ Evaluate model performance.
 The target variable is:  price
 
 The model learns from the other features and predicts the expected price of a used Ford car.
+
+🔍 Exploratory Data Analysis
+
+The project performs EDA to understand the data and relationships between features.
+
+Analysis includes:
+Price distribution
+Car model distribution
+Price vs mileage
+Price vs year
+Price vs engine size
+Fuel type analysis
+Transmission analysis
+Correlation analysis
+Detection of outliers
+
+Visualizations
+📊 Histogram
+📈 Scatter Plot
+📦 Box Plot
+📊 Bar Chart
+🔥 Correlation Heatmap
+
+🛠️ Technologies Used
+Python
+Pandas
+NumPy
+Matplotlib
+Seaborn
+Scikit-learn
+Kaggle
+
+🤖 Machine Learning
+
+This is a Regression Problem because the target variable price is a continuous numerical value.
